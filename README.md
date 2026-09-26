@@ -72,3 +72,15 @@ This system is intended as a **research and development tool** for understanding
 ## License
 
 MIT License
+
+---
+
+## 📜 Proprietary Copyright & Commercial Rights Notice
+
+> [!IMPORTANT]
+> **Copyright © 2026 Imam Ud Doula (imamshadin004@gmail.com). All Rights Reserved.**
+> 
+> **CONFIDENTIAL & PROPRIETARY INTELLECTUAL PROPERTY.**
+> 
+> This software, its architecture, algorithms, and associated assets are the exclusive intellectual property of **Imam Ud Doula**.
+> Unauthorized copying, replication, redistribution, or commercial deployment is strictly prohibited without prior written permission. Contact: `imamshadin004@gmail.com`.
